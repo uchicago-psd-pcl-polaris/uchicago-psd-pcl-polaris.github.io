@@ -1,86 +1,225 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>PoLARIS | Polymer Laboratory for AI, Robotics, Informatics, and Standards</title>
-  <meta name="description" content="PoLARIS: The nation's first programmable cloud laboratory node dedicated to polymer science.">
-  <link rel="stylesheet" href="assets/css/style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PoLARIS | Programmable cloud laboratory for soft materials</title>
+<meta name="description" content="PoLARIS is a National Science Foundation Programmable Cloud Laboratory node for soft materials, led by the University of Chicago with Argonne National Laboratory.">
+<link rel="icon" href="assets/images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
 </head>
 <body>
-  <main class="container">
-    <div class="hero">
-      <img src="assets/images/logo.png" alt="PoLARIS Logo" class="logo">
-      <p class="tagline">Polymer Laboratory for AI, Robotics, Informatics, and Standards</p>
-      <p class="award">NSF Award 2607613 – PCL-Test Bed</p>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/images/logo.png" alt=""><span>PoLARIS</span></a>
+    <ul>
+      <li><a href="#can">What you'll do</a></li>
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#network">The network</a></li>
+      <li><a href="#status">Where we are</a></li>
+      <li><a href="#news">News</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="#contact" style="color:var(--maroon);font-weight:500">Get in touch</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <img src="assets/images/logo.png" alt="PoLARIS" class="hero-logo">
+      <h1>Bring your soft materials problem. Leave with answers.</h1>
+      <p class="lede">PoLARIS is a programmable cloud laboratory for soft materials, now being built. You'll bring the question. Our scientists and AI planning tools will work with you to design the campaign, and robots across the University of Chicago and Argonne National Laboratory will run it, returning curated, machine-readable data to you wherever you are.</p>
+      <a class="btn btn-primary" href="#contact">Join early access</a>
+      <a class="btn btn-ghost" href="#can">See what you'll be able to do</a>
+      <small>External research campaigns open in 2028, and early conversations shape what we build.<br>A National Science Foundation Programmable Cloud Laboratory node. NSF Award 2607613.</small>
     </div>
+    <!-- Asset wanted: 10 to 15 second silent loop of a robot arm dispensing, spin-coating, or moving vials in the Hyde Park lab. Close framing, no people in shot. -->
+    <div class="media">
+      <strong>VIDEO COMING SOON</strong>
+      Robots at work in the Hyde Park High-Throughput Polymer Lab.
+    </div>
+  </div>
+</header>
 
-    <h2>About</h2>
-    <p>PoLARIS is the nation's first <strong>programmable cloud laboratory (PCL) node</strong> dedicated to polymer science. We unify 20+ autonomous stations into a single programmable environment enabling AI-driven polymer synthesis, processing, and characterization at 100–300 experiments/day through cloud interfaces.</p>
+<div class="doors">
+  <div class="wrap">
+    <div class="door">
+      <h3>For researchers</h3>
+      <p>Run synthesis, formulation, processing, and characterization campaigns without owning the instruments.</p>
+      <a href="#can">What you'll be able to do</a>
+    </div>
+    <div class="door">
+      <h3>For laboratories and nodes</h3>
+      <p>Connect your instruments to ours. PoLARIS is being built on open interfaces so experiments, samples, and data can move between laboratories.</p>
+      <a href="#network">Part of a national network</a>
+    </div>
+    <div class="door">
+      <h3>For partners and funders</h3>
+      <p>Soft materials underpin coatings, electronics, packaging, and energy storage. Work with us to turn discovery into manufacturable processes.</p>
+      <a href="#contact">Get in touch</a>
+    </div>
+  </div>
+</div>
 
-    <img src="assets/images/facilities.png" alt="PoLARIS Facilities" class="facilities-img">
+<section class="can" id="can">
+  <div class="wrap">
+    <div>
+      <h2>What you'll be able to do here</h2>
+      <p class="lede">PoLARIS is designed around the questions soft-materials researchers actually ask. Here is what a campaign is designed to do for you.</p>
+      <dl>
+        <dt>Explore a formulation space you couldn't search by hand</dt>
+        <dd>Define the variables that matter, such as monomers, additives, surfactants, and processing conditions, and let active learning choose which experiments to run next. Campaigns are designed to run around the clock and stop when the model is confident.</dd>
+        <dt>Go from synthesis to properties in one workflow</dt>
+        <dd>A single campaign is designed to synthesize a library of polymers, cast them into films, and measure their thermal, mechanical, optical, or electrochemical properties, with every step and every sample tracked.</dd>
+        <dt>Understand why, not just what</dt>
+        <dd>Spectroscopy, scattering, microscopy, and rheology will be coordinated so that structure, processing history, and performance are linked in the data you get back.</dd>
+        <dt>Get data you can build on</dt>
+        <dd>Results are designed to arrive with standardized metadata and full provenance, ready for your own models or for sharing. Nothing locked in a notebook.</dd>
+        <dt>Bring your own problem</dt>
+        <dd>Our first internal campaigns span dense suspensions and composites, latex coatings, mixed ionic–electronic polymers, electrochromics, and polymer stability. If your question is about soft materials, it probably fits. <a href="#contact">Tell us about it.</a></dd>
+      </dl>
+    </div>
+    <aside class="side">
+      <!-- Asset wanted: one real result from an existing campaign, such as a property map or before-and-after from Polybot's electronic-polymer work, with a one-line caption. Real data, not stock imagery. -->
+      <div class="media">
+        <strong>IMAGE COMING SOON</strong>
+        A real result from one of our first campaigns.
+      </div>
+      <!-- Asset wanted: a microscopy or scattering image of a soft material, cropped tight so it reads as texture. -->
+      <div class="media" style="min-height:180px">
+        <strong>IMAGE COMING SOON</strong>
+        Soft materials up close.
+      </div>
+    </aside>
+  </div>
+</section>
 
-    <h2>Leadership</h2>
-    <table>
-      <thead>
-        <tr>
-          <th>Name</th>
-          <th>Responsibility</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>Ian Foster</td>
-          <td>Infrastructure & Networking</td>
-        </tr>
-        <tr>
-          <td>Jie Xu</td>
-          <td>Instrumentation & Automation</td>
-        </tr>
-        <tr>
-          <td>Stuart Rowan</td>
-          <td>Science Driver & User Engagement</td>
-        </tr>
-        <tr>
-          <td>Yuxin Chen</td>
-          <td>AI & Workflow</td>
-        </tr>
-        <tr>
-          <td>Kyle Chard</td>
-          <td>Data & Software</td>
-        </tr>
-      </tbody>
-    </table>
+<section class="how" id="how">
+  <div class="wrap">
+    <h2>How it will work</h2>
+    <p class="lede">Five existing facilities, being connected into one laboratory.</p>
+    <div class="steps">
+      <div class="step"><h3>Define</h3><p>You describe your goal. PoLARIS staff and AI planning tools turn it into a campaign with measurable targets.</p></div>
+      <div class="step"><h3>Plan</h3><p>The campaign is mapped onto instruments across our facilities and checked for safety and feasibility.</p></div>
+      <div class="step"><h3>Run</h3><p>Robots and automated instruments carry out the work. When a sample moves between buildings, it is barcoded and tracked, so provenance is never lost.</p></div>
+      <div class="step"><h3>Learn</h3><p>Data arrives curated and machine-readable. Models update, propose the next experiments, and the loop continues.</p></div>
+    </div>
+    <div class="diagram">
+      <img src="assets/images/facilities.png" alt="Diagram of the five PoLARIS facilities connected through MADSci and Globus">
+      <ul class="caps">
+        <li><b>Synthesis and formulation at scale</b>Hyde Park High-Throughput Polymer Lab, Polybot at Argonne</li>
+        <li><b>Molecular, thermal, and spectroscopic characterization</b>Soft Matter Characterization Facility</li>
+        <li><b>Imaging and local structure</b>Materials Preparation and Measurement Laboratory</li>
+        <li><b>Structure at the nanoscale</b>Advanced Photon Source beamline 12-ID</li>
+      </ul>
+    </div>
+    <p class="foundation">PoLARIS is being built on <a href="https://ad-sdl.github.io/MADSci/">MADSci</a>, an open framework for autonomous laboratories, and <a href="https://www.globus.org">Globus</a>, the research data platform used by more than 250 institutions worldwide. The same interfaces that connect our five facilities are open to connect yours.</p>
+    <div class="strip">
+      <!-- Assets wanted: one photo per facility. Hyde Park lab: a robot mid-task. Polybot: the platform, well lit. SMCF: an instrument detail, not a room. APS 12-ID: the beamline or a scattering pattern. -->
+      <div class="media"><strong>PHOTO COMING SOON</strong>Hyde Park High-Throughput Polymer Lab</div>
+      <div class="media"><strong>PHOTO COMING SOON</strong>Polybot at Argonne</div>
+      <div class="media"><strong>PHOTO COMING SOON</strong>Soft Matter Characterization Facility</div>
+      <div class="media"><strong>PHOTO COMING SOON</strong>Advanced Photon Source beamline 12-ID</div>
+    </div>
+  </div>
+</section>
 
-    <h2>Location</h2>
-    <img src="assets/images/map.png" alt="PoLARIS Locations" class="map-img">
-    <p class="location-text"><strong>University of Chicago</strong> and <strong>Argonne National Laboratory</strong>, Chicago, Illinois</p>
+<section class="network" id="network">
+  <div class="wrap">
+    <div>
+      <h2>Part of a national network</h2>
+      <p>PoLARIS is one of the nodes in the National Science Foundation's Programmable Cloud Laboratory network, a national effort to make autonomous experimentation available to every researcher.</p>
+      <p>Each node brings different instruments and different science. The network works when campaigns, samples, and data can move between nodes as easily as they move within one.</p>
+      <p>That is the problem PoLARIS is designed around. Our facilities span two institutions and a dozen buildings, and from the start we are treating every instrument as a node with a standard interface, every workflow as portable, and every dataset as something another laboratory should be able to find and reuse. Our team has spent decades building the shared infrastructure that lets independent institutions work as one, and we are bringing that experience to the network's work on interoperability.</p>
+      <a class="btn btn-ghost" href="#contact">Connect your laboratory</a>
+    </div>
+    <!-- Asset wanted: abstract network diagram of PoLARIS and the other PCL nodes, with campaigns, samples, and data flowing between them. No geography. Replace with the official PCL network graphic if NSF produces one. -->
+    <div class="media">
+      <strong>GRAPHIC COMING SOON</strong>
+      The Programmable Cloud Laboratory network.
+    </div>
+  </div>
+</section>
 
+<section id="status">
+  <div class="wrap">
+    <h2>Where we are</h2>
+    <p class="lede">PoLARIS builds on facilities that are already running. We are now connecting them into a single programmable system.</p>
+    <div class="timeline">
+      <div class="tl now"><h3>2026 — Awarded</h3><p>NSF selects PoLARIS as a Programmable Cloud Laboratory node. Integration of existing facilities begins.</p></div>
+      <div class="tl"><h3>2027 — First campaigns</h3><p>Internal science campaigns exercise the system end to end. Recruitment workshops open to prospective users.</p></div>
+      <div class="tl"><h3>2028 — External users</h3><p>First external research campaigns.</p></div>
+      <div class="tl"><h3>Beyond — A national resource</h3><p>PoLARIS operates as a shared facility, connected to other PCL nodes.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Tell us what you're working on</h2>
+      <p class="lede">Whether you have a research question, a laboratory you'd like to connect, or an interest in partnering, we want to hear from you. Early conversations shape what PoLARIS becomes.</p>
+      <p>Or write to Karl Putz, Program Director, at <a href="mailto:karlputz@uchicago.edu">karlputz@uchicago.edu</a>.</p>
+      <!-- Asset wanted: plain portrait of Karl Putz. -->
+      <div class="media">
+        <strong>PHOTO COMING SOON</strong>
+        Karl Putz, Program Director. The first person to talk to if you don't already know who to ask.
+      </div>
+    </div>
+    <form id="interest">
+      <label for="n">Name</label><input id="n" type="text" required>
+      <label for="i">Institution or company</label><input id="i" type="text">
+      <label for="e">Email</label><input id="e" type="email" required>
+      <label for="r">I am a</label>
+      <select id="r"><option>Researcher</option><option>Laboratory or PCL node</option><option>Industry partner</option><option>Funder or program officer</option><option>Student</option><option>Press</option><option>Other</option></select>
+      <label for="m">What are you interested in?</label><textarea id="m"></textarea>
+      <div class="check"><input id="c" type="checkbox"><label for="c" style="margin:0;font-weight:400">Contact me about workshops and calls for proposals</label></div>
+      <button class="btn btn-primary" type="submit">Send</button>
+      <p class="contact-note">Send opens your email program with your message filled in, addressed to the PoLARIS program director.</p>
+    </form>
+  </div>
+</section>
+
+<section class="news" id="news">
+  <div class="wrap">
     <h2>News</h2>
     <ul>
-      <li><a href="https://pme.uchicago.edu/news-events/news/remotely-operated-robotic-lab-receives-20-million-national-science-foundation">Remotely operated robotic lab receives $20 million from National Science Foundation</a> (UChicago PME)</li>
-      <li><a href="https://www.nsf.gov/tip/updates/nsf-announces-400m-investment-new-national-network-ai">NSF announces $400M investment in new national network of AI-driven programmable cloud laboratories</a> (NSF)</li>
+      <li><time>July 2026</time><div><a href="https://pme.uchicago.edu/news-events/news/remotely-operated-robotic-lab-receives-20-million-national-science-foundation">Remotely operated robotic lab receives $20 million from the National Science Foundation</a><span class="src">UChicago Pritzker School of Molecular Engineering</span></div></li>
+      <li><time>2026</time><div><a href="https://www.nsf.gov/tip/updates/nsf-announces-400m-investment-new-national-network-ai">NSF announces $400M investment in a national network of AI-driven programmable cloud laboratories</a><span class="src">National Science Foundation</span></div></li>
     </ul>
+  </div>
+</section>
 
-    <h2>Links</h2>
-    <ul>
-      <li><a href="https://ad-sdl.github.io/MADSci/">MADSci: Modular Autonomous Discovery for Science</a></li>
-      <li><a href="https://www.globus.org">Globus Research Data Management</a></li>
-    </ul>
-
-    <h2>Partners</h2>
-    <p>PoLARIS is led by the University of Chicago, with partners Argonne National Laboratory, NC State University, New York University, and Toyota Technological Institute at Chicago.</p>
-    <div class="partner-logos">
-      <img src="assets/images/logos/uchicago.png" alt="University of Chicago" class="logo-taller">
-      <img src="assets/images/logos/argonne.png" alt="Argonne National Laboratory" class="logo-tall">
-      <img src="assets/images/logos/ncstate.png" alt="NC State University" class="logo-tall">
-      <img src="assets/images/logos/nyu.jpeg" alt="New York University" class="logo-tall">
-      <img src="assets/images/logos/ttic.png" alt="Toyota Technological Institute at Chicago">
+<footer>
+  <div class="wrap">
+    <div>
+      <img src="assets/images/logo.png" alt="PoLARIS" class="footer-logo">
+      <p>PoLARIS is led by the University of Chicago with Argonne National Laboratory, NC State University, New York University, and the Toyota Technological Institute at Chicago.</p>
+      <p>Supported by the National Science Foundation under Award 2607613. Any opinions, findings, and conclusions or recommendations expressed in this material are those of the authors and do not necessarily reflect the views of the National Science Foundation.</p>
     </div>
+    <div>
+      <p><a href="about.html">About PoLARIS</a><a href="https://ad-sdl.github.io/MADSci/">MADSci</a><a href="https://www.globus.org">Globus</a><a href="https://www.nsf.gov/tip/updates/nsf-announces-400m-investment-new-national-network-ai">NSF PCL program</a></p>
+      <p><a href="https://pcl-polaris.org">pcl-polaris.org</a></p>
+      <p>© 2026 The University of Chicago</p>
+    </div>
+  </div>
+</footer>
 
-    <hr>
-    <p class="footer-note">PoLARIS is funded by the National Science Foundation.<br>
-    <a href="https://pcl-polaris.github.io">pcl-polaris.github.io</a></p>
-  </main>
+<script>
+document.getElementById('interest').addEventListener('submit', function (ev) {
+  ev.preventDefault();
+  var v = function (id) { return document.getElementById(id).value.trim(); };
+  var body = 'Name: ' + v('n') + '\nInstitution: ' + v('i') + '\nEmail: ' + v('e') +
+    '\nI am a: ' + v('r') + '\nContact me about workshops: ' + (document.getElementById('c').checked ? 'Yes' : 'No') +
+    '\n\n' + v('m');
+  window.location.href = 'mailto:karlputz@uchicago.edu?subject=' +
+    encodeURIComponent('PoLARIS inquiry: ' + v('r')) + '&body=' + encodeURIComponent(body);
+});
+</script>
 </body>
 </html>
